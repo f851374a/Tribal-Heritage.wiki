@@ -8,5 +8,5 @@ The purpose of this mod is adding tribe-related items that will be useful in lat
 **Meneh. Replaces poker for tribes.
 **Akarala. Replaces billiard for tribes.
 *Two new bow weapons. They can be crafted by any player faction.
-**Compound bow. Industrial era bow. Can be crafted at machining table if you have "Recurve bow" technology technology.
+**Compound bow. Industrial era bow. Can be crafted at machining table without any technology needed.
 **Charge bow. Spacer era bow-shaped weapon. Can be crafted at fabrication bench if you have "Pulse charged munitions" technology.
